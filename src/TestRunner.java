@@ -1,12 +1,11 @@
 import java.lang.reflect.Method;
 import java.util.ArrayList;
-import java.util.List;
 
 public class TestRunner {
     // Instantiated version of Test Class, used with Reflection API to call its methods.
     private final Object testInstance;
     // List of @Test annotated methods found from Test Class.
-    private final List<Method> testMethods;
+    private final ArrayList<Method> testMethods;
 
     // Instantiate a testClass object and retrieve all @Test annotated methods.
     public TestRunner(Class<?> testClass){
