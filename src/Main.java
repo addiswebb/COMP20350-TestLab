@@ -1,4 +1,4 @@
 void main() {
-    TestRunner tr = new TestRunner(Tests.class);
-    tr.runTests(false,true);
+    MultiTestRunner mtr = new MultiTestRunner(new Class<?>[]{Tests.class, Tests.class});
+    mtr.runTests();
 }
